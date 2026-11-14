@@ -3,7 +3,8 @@ message: "If you use this reconstruction or its data, please cite it as below."
 title: "SKALA: an interactive reconstruction of the Chernobyl unit 4 process computer"
 type: software
 authors:
-  - name: "Fernand G."
+  - given-names: "Fernand"
+    family-names: "Gouveia"
 version: "3.3.1"
 date-released: "2026-11-05"
 repository-code: "https://github.com/renderedsheep/skala-simulator"

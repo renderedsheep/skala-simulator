@@ -1,6 +1,6 @@
 # Учебное пособие по симулятору СКАЛА
 
-Fernand G. · октябрь 2026 · версия 3.3
+Fernand Gouveia · октябрь 2026 · версия 3.3
 
 *Перевод английского издания выполнен с помощью Claude (Anthropic). При расхождениях основным считается [английский текст](https://github.com/renderedsheep/skala-simulator/blob/main/docs/SKALA-Training-Manual.md).*
 

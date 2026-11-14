@@ -224,7 +224,7 @@ This reconstruction rests on the shoulders of experts and their work (and some i
 
 ## License
 
-Built by Fernand G. (2026).
+Built by Fernand Gouveia (2026).
 
 - **Code** (`src/`, `tests/`, the build and the page itself) is under the [Apache License 2.0](LICENSE).
 - **Content** (the training manuals, docs, reference data and this README) is under [Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).

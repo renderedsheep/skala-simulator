@@ -1,6 +1,6 @@
 # SKALA Simulator Training Manual
 
-Fernand G. · October 2026 · version 3.3
+Fernand Gouveia · October 2026 · version 3.3
 
 ## 1. Introduction
 
