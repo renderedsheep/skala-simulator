@@ -234,6 +234,8 @@ Built by Fernand Gouveia (2026).
 
 <p align="center"><sub>
 On 26 April 1986 reactor No. 4 of the Chernobyl Nuclear Power Plant was destroyed at about 01:23:45.<br>
-Two plant workers died that night. 134 people were later diagnosed with acute radiation syndrome.<br>
-This project is made in their memory and for the people who worked to understand what happened.
+Two plant workers died that night. Of the 134 people diagnosed with acute radiation syndrome, 28 more died within months.<br>
+Thousands who were children at the time later developed thyroid cancer. Estimates of eventual cancer deaths range from about 4,000 among the most exposed to about 16,000 across Europe.<br>
+The true death toll may never be known.<br>
+This project is made in their memory and for those who work to understand what happened.
 </sub></p>
